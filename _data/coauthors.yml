@@ -2,6 +2,10 @@
   - firstname: ["Anna"]
     url: https://annaebair.github.io/
 
+"chen":
+  - firstname: ["Kevin"]
+    url: https://www.linkedin.com/in/kevin-chen-698a2456
+
 "cheng":
   - firstname: ["Yu"]
     url: https://cs.brown.edu/people/ycheng79/
@@ -33,6 +37,10 @@
   - firstname: ["Yarin"]
     url: https://www.cs.ox.ac.uk/people/yarin.gal/website/
 
+"giryes":
+  - firstname: ["Raja"]
+    url: https://www.giryes.sites.tau.ac.il/
+
 "goldstein":
   - firstname: ["Tom"]
     url: https://www.cs.umd.edu/~tomg/
@@ -40,6 +48,10 @@
 "gravin":
   - firstname: ["Nick", "Nikolai"]
     url: https://logic.pdmi.ras.ru/~gravin/
+
+"hamburger":
+  - firstname: ["Jackson"]
+    url: https://www.linkedin.com/in/jackson-hamburger-986a2873
 
 "jecmen":
   - firstname: ["Steven"]
@@ -57,6 +69,10 @@
   - firstname: ["Zico", "J. Zico"]
     url: https://zicokolter.com/
 
+"krahenbuhl":
+  - firstname: ["Philipp"]
+    url: https://www.philkr.net/
+
 "liang":
   - firstname: ["Jingxun"]
     url: https://sites.google.com/view/jingxun/home
@@ -68,6 +84,10 @@
 "maini":
   - firstname: ["Pratyush"]
     url: https://pratyushmaini.github.io/
+
+"petrenko":
+  - firstname: ["Aleksei"]
+    url: https://petrenko.sh/
 
 "raghunathan":
   - firstname: ["Aditi"]
