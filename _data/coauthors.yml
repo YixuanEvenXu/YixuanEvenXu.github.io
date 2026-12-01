@@ -4,7 +4,7 @@
 
 "chen":
   - firstname: ["Kevin"]
-    url: https://www.linkedin.com/in/kevin-chen-698a2456
+    url: https://cs.stanford.edu/~kchen92/
 
 "cheng":
   - firstname: ["Yu"]
@@ -39,7 +39,7 @@
 
 "giryes":
   - firstname: ["Raja"]
-    url: https://www.giryes.sites.tau.ac.il/
+    url: https://english.tau.ac.il/profile/raja
 
 "goldstein":
   - firstname: ["Tom"]
@@ -48,10 +48,6 @@
 "gravin":
   - firstname: ["Nick", "Nikolai"]
     url: https://logic.pdmi.ras.ru/~gravin/
-
-"hamburger":
-  - firstname: ["Jackson"]
-    url: https://www.linkedin.com/in/jackson-hamburger-986a2873
 
 "jecmen":
   - firstname: ["Steven"]
